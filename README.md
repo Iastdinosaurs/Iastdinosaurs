@@ -12,7 +12,7 @@
 <sub>⠀  ⠀Friday / Atlas.⠀ ⠀ ⠀He/Him.⠀ ⠀ ⠀*7*teen.⠀ ⠀ ⠀Interact with **Care** 24/7.
 
   **0²**
-<sub> ⠀ ⠀ ⠀[fluffle](https://fluffle.cc/studios) ⠀ ⠀ ⠀[ata](https://friday.atabook.org) ⠀ ⠀ ⠀[free robux](https://helpourpeople.carrd.co) </sub>
+<sub> ⠀ ⠀ ⠀[ata](https://friday.atabook.org) ⠀ ⠀ ⠀[free robux](https://helpourpeople.carrd.co)</sub>
 
 **0³**
 <sub> ⠀ ⠀ ⠀**C+H** always encouraged.⠀ ⠀ ⠀Whisper 2 Interact.⠀ ⠀ ⠀Semi-Active.
@@ -20,4 +20,18 @@
   </td>
   </tr>
 </table>
+</div>
+
+<div align=center>
+  <details>
+    <summary>ponytown info</summary>
+
+feel free to interact whenever + i'm almost always on ponytown to socialize.
+
+basic dni, i prefer if 14 and under and over 21 wouldn't interact.
+
+fandoms vary within animangas, roblox, minecraft, etc. + just ask.
+
+my spinterest is ultrakill, but i don't talk about my interests much in general.
+  </details>
 </div>
